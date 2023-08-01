@@ -1,0 +1,5 @@
+
+Mental health refers to the overall psychological well-being of an individual, encompassing their emotional, psychological, and social state. It is a critical aspect of overall health and plays a significant role in how people think, feel, and act in their daily lives.[Mental health](https://heathylife4you.blogspot.com/2023/06/MENTAL-HEALTH.html)influences how we handle stress, interact with others, make decisions, and cope with challenges.
+![1d87263f98d826d2433f6efdc4c02fa7](https://github.com/usman-chishty/Health-fitness/assets/138052949/ad3e9a30-a32f-4569-bac1-99cae4132067)
+
+Good mental health allows individuals to lead fulfilling lives, maintain healthy relationships, and contribute positively to their communities. On the other hand, poor mental health can lead to various mental health disorders or conditions, such as anxiety, depression, bipolar disorder, schizophrenia, and others.
